@@ -224,6 +224,7 @@ dependencies {
     implementation(libs.upnp)
     implementation(libs.quickie)
     implementation(libs.material3)
+    implementation(libs.guardian.geoip)
 
     // Google Play Billing (Orbot Tip Jar), only in the "play" store flavor
     "playImplementation"(libs.play.billing)
@@ -234,7 +235,6 @@ dependencies {
 
 
     // Tor
-    implementation(files("../libs/geoip.jar"))
     api(libs.tor.android)
     // uncomment to use a local build of tor-android:
     // api(files("../../tor-android/tor-android-binary/build/outputs/aar/tor-android-binary-debug.aar"))
