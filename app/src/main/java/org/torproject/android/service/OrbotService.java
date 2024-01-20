@@ -325,6 +325,7 @@ public class OrbotService extends VpnService implements TorControlCommands {
                 if (!hasGeoip || !hasGeoip6 || Prefs.isGeoIpReinstallNeeded()) {
                     try {
                         GeoipUtils.overwriteGeoIPFiles(this);
+                        Log.i(TAG, "Installing geoip files...");
                         Prefs.setGeoIpReinstallNeeded(false);
                     } catch (IOException io) { // user has < 10MB free space on disk...
                         Log.e(TAG, "Error installing geoip files", io);
