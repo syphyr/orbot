@@ -192,6 +192,7 @@ androidComponents {
 }
 
 dependencies {
+    implementation(project(":OrbotLib"))
     implementation(libs.androidx.core)
     implementation(libs.androidx.datastore.preferences)
     implementation(libs.androidx.datastore.tink)
@@ -215,7 +216,6 @@ dependencies {
     "playImplementation"(libs.play.billing)
 
     // IPtProxy (for Snowflake, obfs4, dnstt and all other pluggable transports)
-    implementation(libs.iptproxy)
     // uncomment to use a local build of IPtProxy:
     // implementation(files("../../IPtProxy/IPtProxy.aar"))
 
