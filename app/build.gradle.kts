@@ -22,7 +22,7 @@ kotlin {
 }
 
 //17.9.9-RC-2-tor-0.4.9.18.1
-val orbotBaseVersionCode = 1799300200
+val orbotBaseVersionCode = 1799300250
 
 fun getVersionName(): Provider<String> {
     // Gets the version name from the latest Git tag
